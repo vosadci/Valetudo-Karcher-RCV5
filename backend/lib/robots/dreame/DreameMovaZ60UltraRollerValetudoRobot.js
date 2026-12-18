@@ -295,6 +295,9 @@ class DreameMovaZ60UltraRollerValetudoRobot extends DreameGen4ValetudoRobot {
                 quirkFactory.getQuirk(DreameQuirkFactory.KNOWN_QUIRKS.DUSTBAG_DRYING),
                 quirkFactory.getQuirk(DreameQuirkFactory.KNOWN_QUIRKS.HURDLE_CROSSING_MODE),
                 quirkFactory.getQuirk(DreameQuirkFactory.KNOWN_QUIRKS.OBSTACLE_RETRY_CLEAN_LATER),
+                quirkFactory.getQuirk(DreameQuirkFactory.KNOWN_QUIRKS.FAN_SPEED_ONE_TIME_TURBO),
+                quirkFactory.getQuirk(DreameQuirkFactory.KNOWN_QUIRKS.AUTOMATIC_LIDAR_TOWER_RETRACTION),
+                quirkFactory.getQuirk(DreameQuirkFactory.KNOWN_QUIRKS.STATUS_LED),
             ]
         }));
 
@@ -397,7 +400,8 @@ class DreameMovaZ60UltraRollerValetudoRobot extends DreameGen4ValetudoRobot {
 
         return [
             "mova.vacuum.r9540h",
-            "mova.vacuum.r9540a"
+            "mova.vacuum.r9540a",
+            "mova.vacuum.r9540k"
         ].includes(deviceConf?.model);
     }
 }
