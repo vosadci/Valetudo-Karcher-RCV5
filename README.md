@@ -13,6 +13,9 @@
 > [contrib/karcher-rcv5/README.md](contrib/karcher-rcv5/README.md).
 > Everything bellow is unchanged from upstream. Changes are mostly in contrib/
 
+> Looking for an app? [RoboCommander](https://robocommander.xhtml.md) controls your robot from iOS, macOS, tvOS and watchOS.
+> It is not related to, endorsed by or supported by the Valetudo project.
+
 Valetudo is a cloud replacement for vacuum robots enabling local-only operation. It is not a custom firmware.<br/>
 Here's a diagram illustrating the core operation principle:
 
